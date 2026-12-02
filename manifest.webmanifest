@@ -1,0 +1,9 @@
+{
+  "name": "2048 ARENA",
+  "short_name": "2048 ARENA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0b1e",
+  "theme_color": "#0d0b1e",
+  "icons": [{ "src": "assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

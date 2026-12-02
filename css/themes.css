@@ -1,0 +1,102 @@
+/* Design tokens: dark (default) + light, and unlockable tile skins. */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d0b1e;
+  --bg-2: #171340;
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-2: rgba(255, 255, 255, 0.11);
+  --surface-solid: #1b1745;
+  --border: rgba(255, 255, 255, 0.13);
+  --text: #f6f3ff;
+  --muted: #aaa3d6;
+  --primary: #8b5cf6;
+  --primary-2: #ec4899;
+  --accent: #22d3ee;
+  --gold: #ffd166;
+  --silver: #d6dcea;
+  --bronze: #e29a5c;
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --danger: #fb7185;
+  --grad: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+  --grad-2: linear-gradient(135deg, #22d3ee 0%, #8b5cf6 100%);
+  --grad-gold: linear-gradient(135deg, #ffe08a 0%, #ff9f1c 100%);
+  --board-bg: #1c1747;
+  --cell-bg: rgba(255, 255, 255, 0.07);
+  --obstacle-bg: repeating-linear-gradient(45deg, #2a2560, #2a2560 6px, #342d75 6px, #342d75 12px);
+  --shadow: 0 10px 30px rgba(5, 3, 25, 0.45);
+  --glow: 0 0 24px rgba(139, 92, 246, 0.45);
+  --blob-1: rgba(139, 92, 246, 0.35);
+  --blob-2: rgba(236, 72, 153, 0.28);
+  --blob-3: rgba(34, 211, 238, 0.22);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --font: "Poppins", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-num: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --nav-w: 230px;
+  --slide: 110ms;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f1ff;
+  --bg-2: #e8e2ff;
+  --surface: rgba(255, 255, 255, 0.72);
+  --surface-2: rgba(255, 255, 255, 0.95);
+  --surface-solid: #ffffff;
+  --border: rgba(60, 40, 140, 0.14);
+  --text: #1d1640;
+  --muted: #6a6397;
+  --primary: #7c3aed;
+  --primary-2: #db2777;
+  --accent: #0891b2;
+  --gold: #d99a00;
+  --silver: #8d96ad;
+  --bronze: #b8692d;
+  --ok: #059669;
+  --warn: #d97706;
+  --danger: #e11d48;
+  --board-bg: #d9d0ff;
+  --cell-bg: rgba(60, 40, 140, 0.1);
+  --obstacle-bg: repeating-linear-gradient(45deg, #b9aef0, #b9aef0 6px, #a99ce8 6px, #a99ce8 12px);
+  --shadow: 0 10px 30px rgba(80, 50, 170, 0.18);
+  --glow: 0 0 24px rgba(124, 58, 237, 0.25);
+  --blob-1: rgba(139, 92, 246, 0.25);
+  --blob-2: rgba(236, 72, 153, 0.2);
+  --blob-3: rgba(34, 211, 238, 0.2);
+}
+
+/* ---- Tile skins ------------------------------------------------------- */
+:root,
+:root[data-skin="classic"] {
+  --t2: #5b6cff; --t4: #7a5cff; --t8: #a35cff; --t16: #d05cff; --t32: #ff5cd0; --t64: #ff5c8a;
+  --t128: #ff8a3d; --t256: #ffb02e; --t512: #ffd23f; --t1024: #8be04e; --t2048: #2ee6a6; --tsuper: #22d3ee;
+  --tfg: #ffffff; --tfg-low: #ffffff;
+}
+:root[data-skin="candy"] {
+  --t2: #ff9ec7; --t4: #ff7eb6; --t8: #ff6fa3; --t16: #ff5c93; --t32: #ff8fd3; --t64: #d77bff;
+  --t128: #a58bff; --t256: #7eb7ff; --t512: #5ee0ff; --t1024: #6ff0c0; --t2048: #ffe27a; --tsuper: #ffb347;
+}
+:root[data-skin="ocean"] {
+  --t2: #38bdf8; --t4: #0ea5e9; --t8: #0284c7; --t16: #2563eb; --t32: #4f46e5; --t64: #7c3aed;
+  --t128: #0d9488; --t256: #14b8a6; --t512: #2dd4bf; --t1024: #5eead4; --t2048: #a7f3d0; --tsuper: #ecfeff;
+}
+:root[data-skin="sunset"] {
+  --t2: #fb923c; --t4: #f97316; --t8: #ef4444; --t16: #e11d48; --t32: #be185d; --t64: #a21caf;
+  --t128: #7e22ce; --t256: #f59e0b; --t512: #fbbf24; --t1024: #fde047; --t2048: #fef08a; --tsuper: #ffffff;
+}
+:root[data-skin="mono"] {
+  --t2: #64748b; --t4: #566175; --t8: #475569; --t16: #3f4a5c; --t32: #334155; --t64: #1e293b;
+  --t128: #94a3b8; --t256: #a3b1c6; --t512: #b6c2d3; --t1024: #cbd5e1; --t2048: #e2e8f0; --tsuper: #f8fafc;
+}
+:root[data-skin="sunset"] .tile[data-v="1024"] .tile-inner,
+:root[data-skin="sunset"] .tile[data-v="2048"] .tile-inner,
+:root[data-skin="sunset"] .tile[data-v="512"] .tile-inner,
+:root[data-skin="candy"] .tile .tile-inner,
+:root[data-skin="mono"] .tile[data-v="128"] .tile-inner,
+:root[data-skin="mono"] .tile[data-v="256"] .tile-inner,
+:root[data-skin="mono"] .tile[data-v="512"] .tile-inner,
+:root[data-skin="mono"] .tile[data-v="1024"] .tile-inner,
+:root[data-skin="mono"] .tile[data-v="2048"] .tile-inner,
+:root[data-skin="mono"] .tile[data-v="super"] .tile-inner { color: #1d1640; text-shadow: none; }

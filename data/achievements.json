@@ -1,0 +1,23 @@
+{
+  "achievements": [
+    { "id": "play_1",      "name": "First Steps",      "desc": "Finish your first game",                 "icon": "👣", "xp": 10,  "scope": "both",   "stat": "gamesPlayed",  "gte": 1 },
+    { "id": "play_10",     "name": "Getting Hooked",   "desc": "Play 10 games",                          "icon": "🎮", "xp": 30,  "scope": "both",   "stat": "gamesPlayed",  "gte": 10 },
+    { "id": "play_100",    "name": "Centurion",        "desc": "Play 100 games",                         "icon": "💯", "xp": 150, "scope": "both",   "stat": "gamesPlayed",  "gte": 100 },
+    { "id": "reach_512",   "name": "Warming Up",       "desc": "Reach the 512 tile",                     "icon": "🔥", "xp": 20,  "scope": "both",   "stat": "bestTile",     "gte": 512 },
+    { "id": "reach_1024",  "name": "Almost There",     "desc": "Reach the 1024 tile",                    "icon": "⚡", "xp": 40,  "scope": "both",   "stat": "bestTile",     "gte": 1024 },
+    { "id": "first_2048",  "name": "First 2048",       "desc": "Reach the 2048 tile",                    "icon": "🏆", "xp": 100, "scope": "both",   "stat": "bestTile",     "gte": 2048 },
+    { "id": "reach_4096",  "name": "Beyond Limits",    "desc": "Reach the 4096 tile",                    "icon": "💎", "xp": 200, "scope": "both",   "stat": "bestTile",     "gte": 4096 },
+    { "id": "reach_8192",  "name": "Legend",           "desc": "Reach the 8192 tile",                    "icon": "👑", "xp": 400, "scope": "both",   "stat": "bestTile",     "gte": 8192 },
+    { "id": "score_5000",  "name": "Point Collector",  "desc": "Score 5,000 points in one game",         "icon": "⭐", "xp": 30,  "scope": "both",   "stat": "bestScore",    "gte": 5000 },
+    { "id": "score_10000", "name": "Ten Thousand",     "desc": "Score 10,000 points in one game",        "icon": "🌟", "xp": 80,  "scope": "both",   "stat": "bestScore",    "gte": 10000 },
+    { "id": "score_25000", "name": "Score Machine",    "desc": "Score 25,000 points in one game",        "icon": "🚀", "xp": 200, "scope": "both",   "stat": "bestScore",    "gte": 25000 },
+    { "id": "daily_5",     "name": "Daily Devotee",    "desc": "Complete five daily challenges",         "icon": "📅", "xp": 100, "scope": "both",   "stat": "dailyCompleted","gte": 5 },
+    { "id": "streak_3",    "name": "On a Roll",        "desc": "Claim daily rewards three days in a row","icon": "🔁", "xp": 50,  "scope": "both",   "stat": "dailyStreak",  "gte": 3 },
+    { "id": "first_win",   "name": "First Blood",      "desc": "Win your first online match",            "icon": "⚔️", "xp": 50,  "scope": "online", "stat": "wins",         "gte": 1 },
+    { "id": "win_10",      "name": "Arena Veteran",    "desc": "Win 10 online matches",                  "icon": "🛡️", "xp": 200, "scope": "online", "stat": "wins",         "gte": 10 },
+    { "id": "beat_friend", "name": "Friendly Rivalry", "desc": "Beat a friend in a match",               "icon": "🤝", "xp": 60,  "scope": "online", "stat": "beatFriend",   "gte": 1 },
+    { "id": "challenge_5", "name": "Puzzle Solver",    "desc": "Complete 5 challenges",                  "icon": "🧩", "xp": 60,  "scope": "local",  "stat": "challengesCompleted", "gte": 5 },
+    { "id": "challenge_20","name": "Puzzle Master",    "desc": "Complete all 20 challenges",             "icon": "🧠", "xp": 250, "scope": "local",  "stat": "challengesCompleted", "gte": 20 },
+    { "id": "merge_1000",  "name": "Merge Maniac",     "desc": "Perform 1,000 merges",                   "icon": "🔗", "xp": 70,  "scope": "local",  "stat": "totalMerges",  "gte": 1000 }
+  ]
+}

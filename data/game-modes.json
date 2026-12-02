@@ -1,0 +1,25 @@
+{
+  "modes": [
+    { "id": "classic",   "name": "Classic",        "icon": "🎯", "size": 4, "online": "classic", "color": "#ff9f1c", "desc": "The original 2048. Keep playing past 2048 — there is no limit." },
+    { "id": "time60",    "name": "Time Attack 60", "icon": "⚡", "size": 4, "online": "time60",  "color": "#ff5d8f", "limit": 60,  "desc": "Score as much as you can in 60 seconds." },
+    { "id": "time120",   "name": "Time Attack 120","icon": "⏱️", "size": 4, "online": "time120", "color": "#b388ff", "limit": 120, "desc": "Two minutes on the clock. Plan your merges." },
+    { "id": "challenge", "name": "Challenges",     "icon": "🧩", "size": 4, "color": "#06d6a0", "desc": "20 handcrafted puzzles with obstacles, limited moves and targets." },
+    { "id": "big5",      "name": "Big Board 5×5",  "icon": "🔷", "size": 5, "online": "big5",    "color": "#4cc9f0", "desc": "More room, bigger numbers." },
+    { "id": "big6",      "name": "Big Board 6×6",  "icon": "🔶", "size": 6, "online": "big6",    "color": "#4895ef", "desc": "The giant board. Chase 8192 and beyond." },
+    { "id": "daily",     "name": "Daily Puzzle",   "icon": "📅", "size": 4, "online": "daily",   "color": "#ffd166", "desc": "Everyone gets the same board today. One scored attempt." },
+    { "id": "versus",    "name": "Versus",         "icon": "⚔️", "size": 4, "color": "#ef476f", "desc": "Head-to-head with identical tiles. Needs an account." }
+  ],
+  "skins": [
+    { "id": "classic", "name": "Neon",    "level": 1 },
+    { "id": "candy",   "name": "Candy",   "level": 3 },
+    { "id": "ocean",   "name": "Ocean",   "level": 5 },
+    { "id": "sunset",  "name": "Sunset",  "level": 8 },
+    { "id": "mono",    "name": "Mono",    "level": 12 }
+  ],
+  "avatars": [
+    { "e": "🦊", "level": 1 }, { "e": "🐼", "level": 1 }, { "e": "🐯", "level": 1 }, { "e": "🐸", "level": 1 },
+    { "e": "🦁", "level": 1 }, { "e": "🐵", "level": 1 }, { "e": "🐙", "level": 2 }, { "e": "🦄", "level": 3 },
+    { "e": "🐲", "level": 4 }, { "e": "🦉", "level": 5 }, { "e": "🐧", "level": 6 }, { "e": "🦖", "level": 8 },
+    { "e": "👾", "level": 10 }, { "e": "🤖", "level": 12 }, { "e": "👑", "level": 15 }
+  ]
+}

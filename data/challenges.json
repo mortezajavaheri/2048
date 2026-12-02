@@ -1,0 +1,24 @@
+{
+  "challenges": [
+    { "id": 1,  "name": "First Steps",   "desc": "Make a 128 tile in 120 moves.",                         "size": 4, "seed": 1101, "difficulty": 1, "goal": { "type": "tile",  "value": 128 },  "maxMoves": 120 },
+    { "id": 2,  "name": "Quick Hundreds","desc": "Score 500 points within 100 moves.",                    "size": 4, "seed": 2202, "difficulty": 1, "goal": { "type": "score", "value": 500 },  "maxMoves": 100 },
+    { "id": 3,  "name": "Pillars",       "desc": "Four pillars block the centre. Reach 256.",             "size": 4, "seed": 3303, "difficulty": 2, "goal": { "type": "tile",  "value": 256 },  "maxMoves": 260, "obstacles": [5, 6, 9, 10] },
+    { "id": 4,  "name": "Corner Guard",  "desc": "Both corners are sealed. Reach 256.",                   "size": 4, "seed": 4404, "difficulty": 2, "goal": { "type": "tile",  "value": 256 },  "maxMoves": 220, "obstacles": [0, 15] },
+    { "id": 5,  "name": "Sprint",        "desc": "Score 800 points in 45 seconds.",                       "size": 4, "seed": 5505, "difficulty": 2, "goal": { "type": "score", "value": 800 },  "timeLimit": 45 },
+    { "id": 6,  "name": "Tight Squeeze", "desc": "Reach 128 in only 80 moves — every move counts.",       "size": 4, "seed": 6606, "difficulty": 3, "goal": { "type": "tile",  "value": 128 },  "maxMoves": 80 },
+    { "id": 7,  "name": "Crossroads",    "desc": "Four stones form a cross. Reach 512.",                  "size": 4, "seed": 7707, "difficulty": 3, "goal": { "type": "tile",  "value": 512 },  "maxMoves": 400, "obstacles": [1, 4, 11, 14] },
+    { "id": 8,  "name": "Big Little",    "desc": "A roomy 5×5 board. Reach 512 in 330 moves.",            "size": 5, "seed": 8808, "difficulty": 3, "goal": { "type": "tile",  "value": 512 },  "maxMoves": 330 },
+    { "id": 9,  "name": "The Wall",      "desc": "A wall splits the board. Reach 128.",                   "size": 4, "seed": 9909, "difficulty": 3, "goal": { "type": "tile",  "value": 128 },  "maxMoves": 150, "obstacles": [8, 9, 10] },
+    { "id": 10, "name": "Head Start",    "desc": "You start with big tiles. Reach 512 in 220 moves.",     "size": 4, "seed": 1010, "difficulty": 3, "goal": { "type": "tile",  "value": 512 },  "maxMoves": 220, "preset": [{ "idx": 0, "v": 64 }, { "idx": 1, "v": 32 }, { "idx": 2, "v": 16 }, { "idx": 3, "v": 8 }, { "idx": 7, "v": 8 }] },
+    { "id": 11, "name": "Score Rush",    "desc": "Score 3,000 points in 2 minutes.",                      "size": 4, "seed": 1111, "difficulty": 3, "goal": { "type": "score", "value": 3000 }, "timeLimit": 120 },
+    { "id": 12, "name": "Four Corners",  "desc": "All four corners are blocked. Reach 512.",              "size": 4, "seed": 1212, "difficulty": 3, "goal": { "type": "tile",  "value": 512 },  "maxMoves": 380, "obstacles": [0, 3, 12, 15] },
+    { "id": 13, "name": "Six Pack",      "desc": "The giant 6×6 board. Reach 1024.",                      "size": 6, "seed": 1313, "difficulty": 4, "goal": { "type": "tile",  "value": 1024 }, "maxMoves": 600 },
+    { "id": 14, "name": "The Moat",      "desc": "A ring of stone surrounds the centre. Reach 512.",      "size": 5, "seed": 1414, "difficulty": 4, "goal": { "type": "tile",  "value": 512 },  "maxMoves": 380, "obstacles": [6, 7, 8, 11, 13, 16, 17, 18] },
+    { "id": 15, "name": "Narrow Path",   "desc": "Four stones narrow your lanes. Reach 256.",             "size": 4, "seed": 1515, "difficulty": 4, "goal": { "type": "tile",  "value": 256 },  "maxMoves": 200, "obstacles": [1, 2, 13, 14] },
+    { "id": 16, "name": "Perfectionist", "desc": "Reach 1024 in 560 moves. No waste allowed.",            "size": 4, "seed": 1616, "difficulty": 4, "goal": { "type": "tile",  "value": 1024 }, "maxMoves": 560 },
+    { "id": 17, "name": "Time Crunch",   "desc": "Reach 256 in 75 seconds.",                              "size": 4, "seed": 1717, "difficulty": 4, "goal": { "type": "tile",  "value": 256 },  "timeLimit": 75 },
+    { "id": 18, "name": "Diamond",       "desc": "Five stones in a diamond. Reach 1024 on 5×5.",          "size": 5, "seed": 1818, "difficulty": 5, "goal": { "type": "tile",  "value": 1024 }, "maxMoves": 650, "obstacles": [0, 4, 12, 20, 24] },
+    { "id": 19, "name": "Tile Hunter",   "desc": "Start with giants. Merge your way to 1024.",            "size": 4, "seed": 1919, "difficulty": 5, "goal": { "type": "tile",  "value": 1024 }, "maxMoves": 300, "preset": [{ "idx": 0, "v": 512 }, { "idx": 1, "v": 256 }, { "idx": 2, "v": 128 }, { "idx": 3, "v": 64 }, { "idx": 4, "v": 32 }] },
+    { "id": 20, "name": "Grand Finale",  "desc": "Score 10,000 points within 700 moves.",                 "size": 4, "seed": 2020, "difficulty": 5, "goal": { "type": "score", "value": 10000 }, "maxMoves": 700 }
+  ]
+}

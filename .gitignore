@@ -424,3 +424,7 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# 2048 ARENA local-only files
+2048-arena-deploy.zip
+.claude/
